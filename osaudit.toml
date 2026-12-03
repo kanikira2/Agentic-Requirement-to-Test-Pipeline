@@ -1,0 +1,276 @@
+schema = "https://github.com/ASSERT-KTH/assert-research-agent/blob/main/schemas/audit-v1.json"
+
+[paper]
+pdf = "paper/ARTP_paper.pdf"
+
+[results]
+files = ["results/*.json"]
+instruments = ["scripts/compute_metrics.py"]
+
+[[numbers.allow]]
+value = "1,684"
+reason = "Count of API functions reported by the cited TestPilot study, not a result of this paper"
+file = "paper/ARTP_paper.pdf"
+line = 1
+
+[[numbers.allow]]
+value = "29148"
+reason = "Standard number ISO/IEC/IEEE 29148"
+file = "paper/ARTP_paper.pdf"
+line = 1
+
+[[numbers.allow]]
+value = "29148"
+reason = "Standard number ISO/IEC/IEEE 29148 in the reference list"
+file = "paper/ARTP_paper.pdf"
+line = 6
+
+[[numbers.allow]]
+value = "1"
+reason = "Agent number in Table I"
+file = "paper/ARTP_paper.pdf"
+line = 2
+
+[[numbers.allow]]
+value = "2"
+reason = "Agent number in Table I"
+file = "paper/ARTP_paper.pdf"
+line = 2
+
+[[numbers.allow]]
+value = "4"
+reason = "Agent number in Table I"
+file = "paper/ARTP_paper.pdf"
+line = 2
+
+[[numbers.allow]]
+value = "7"
+reason = "Agent number in Table I"
+file = "paper/ARTP_paper.pdf"
+line = 2
+
+[[numbers.allow]]
+value = "1"
+reason = "Equation number"
+file = "paper/ARTP_paper.pdf"
+line = 3
+
+[[numbers.allow]]
+value = "2"
+reason = "Equation number"
+file = "paper/ARTP_paper.pdf"
+line = 3
+
+[[numbers.allow]]
+value = "3"
+reason = "Equation number"
+file = "paper/ARTP_paper.pdf"
+line = 3
+
+[[numbers.allow]]
+value = "100"
+reason = "Percentage conversion constant in Eq. (1)"
+file = "paper/ARTP_paper.pdf"
+line = 3
+
+[[numbers.allow]]
+value = "4"
+reason = "Equation number"
+file = "paper/ARTP_paper.pdf"
+line = 4
+
+[[numbers.allow]]
+value = "100%"
+reason = "Example acceptance threshold proposed for future adoption, not a measurement"
+file = "paper/ARTP_paper.pdf"
+line = 6
+
+[[numbers.allow]]
+value = "100"
+reason = "Document number NIST AI 100-1 in the reference list"
+file = "paper/ARTP_paper.pdf"
+line = 6
+
+[[numbers.allow]]
+value = "1"
+reason = "Bibliographic numbering in the reference list (document, issue or volume numbers)"
+file = "paper/ARTP_paper.pdf"
+line = 6
+occurrence = 1
+
+[[numbers.allow]]
+value = "1"
+reason = "Bibliographic numbering in the reference list (document, issue or volume numbers)"
+file = "paper/ARTP_paper.pdf"
+line = 6
+occurrence = 2
+
+[[numbers.allow]]
+value = "1"
+reason = "Bibliographic numbering in the reference list (document, issue or volume numbers)"
+file = "paper/ARTP_paper.pdf"
+line = 6
+occurrence = 3
+
+[[numbers.allow]]
+value = "1"
+reason = "Bibliographic numbering in the reference list (document, issue or volume numbers)"
+file = "paper/ARTP_paper.pdf"
+line = 6
+occurrence = 4
+
+[[numbers.allow]]
+value = "1"
+reason = "Bibliographic numbering in the reference list (document, issue or volume numbers)"
+file = "paper/ARTP_paper.pdf"
+line = 6
+occurrence = 5
+
+[[numbers.allow]]
+value = "4"
+reason = "Issue number in the reference list"
+file = "paper/ARTP_paper.pdf"
+line = 6
+
+[[numbers.allow]]
+value = "6"
+reason = "Volume number in the reference list"
+file = "paper/ARTP_paper.pdf"
+line = 6
+
+[[numbers.allow]]
+value = "50"
+reason = "Volume number in the reference list"
+file = "paper/ARTP_paper.pdf"
+line = 6
+occurrence = 1
+
+[[numbers.allow]]
+value = "50"
+reason = "Volume number in the reference list"
+file = "paper/ARTP_paper.pdf"
+line = 6
+occurrence = 2
+
+[[numbers.allow]]
+value = "600"
+reason = "Document number NIST AI 600-1 in the reference list"
+file = "paper/ARTP_paper.pdf"
+line = 6
+
+[[numbers.allow]]
+value = "2107.03374"
+reason = "arXiv identifier in the reference list"
+file = "paper/ARTP_paper.pdf"
+line = 6
+
+[[numbers.allow]]
+value = "2018"
+reason = "Publication year in the reference list"
+file = "paper/ARTP_paper.pdf"
+line = 6
+occurrence = 1
+
+[[numbers.allow]]
+value = "2018"
+reason = "Publication year in the reference list"
+file = "paper/ARTP_paper.pdf"
+line = 6
+occurrence = 2
+
+[[numbers.allow]]
+value = "2021"
+reason = "Publication year in the reference list"
+file = "paper/ARTP_paper.pdf"
+line = 6
+
+[[numbers.allow]]
+value = "2023"
+reason = "Publication year in the reference list"
+file = "paper/ARTP_paper.pdf"
+line = 6
+occurrence = 1
+
+[[numbers.allow]]
+value = "2023"
+reason = "Publication year in the reference list"
+file = "paper/ARTP_paper.pdf"
+line = 6
+occurrence = 2
+
+[[numbers.allow]]
+value = "2023"
+reason = "Publication year in the reference list"
+file = "paper/ARTP_paper.pdf"
+line = 6
+occurrence = 3
+
+[[numbers.allow]]
+value = "2024"
+reason = "Publication year in the reference list"
+file = "paper/ARTP_paper.pdf"
+line = 6
+occurrence = 1
+
+[[numbers.allow]]
+value = "2024"
+reason = "Publication year in the reference list"
+file = "paper/ARTP_paper.pdf"
+line = 6
+occurrence = 2
+
+[[numbers.allow]]
+value = "2024"
+reason = "Publication year in the reference list"
+file = "paper/ARTP_paper.pdf"
+line = 6
+occurrence = 3
+
+[[numbers.allow]]
+value = "2024"
+reason = "Publication year in the reference list"
+file = "paper/ARTP_paper.pdf"
+line = 6
+occurrence = 4
+
+[[numbers.allow]]
+value = "2024"
+reason = "Publication year in the reference list"
+file = "paper/ARTP_paper.pdf"
+line = 6
+occurrence = 5
+
+[[numbers.allow]]
+value = "2025"
+reason = "Publication year in the reference list"
+file = "paper/ARTP_paper.pdf"
+line = 6
+
+[[numbers.allow]]
+value = "2026"
+reason = "Publication year in the reference list"
+file = "paper/ARTP_paper.pdf"
+line = 6
+occurrence = 1
+
+[[numbers.allow]]
+value = "2026"
+reason = "Publication year in the reference list"
+file = "paper/ARTP_paper.pdf"
+line = 6
+occurrence = 2
+
+[[numbers.allow]]
+value = "2026"
+reason = "Publication year in the reference list"
+file = "paper/ARTP_paper.pdf"
+line = 6
+occurrence = 3
+
+[[numbers.allow]]
+value = "2026"
+reason = "Publication year in the reference list"
+file = "paper/ARTP_paper.pdf"
+line = 6
+occurrence = 4
+

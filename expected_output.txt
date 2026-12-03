@@ -1,0 +1,16 @@
+Inputs: N=938, H_M=500 h, H_A=30 h
+
+Hours saved            : 470 h
+Effort reduction E_R   : 94.0 %
+Throughput ratio S     : 16.67 x
+Throughput manual P_M  : 1.88 cases/h
+Throughput ARTP P_A    : 31.27 cases/h
+Time per case manual   : 31.98 min
+Time per case ARTP     : 1.92 min
+Break-even r           : 30.06 min/case
+
+Sensitivity (unrecorded review minutes per case):
+  r= 5 min -> adjusted ARTP hours 108.17, reduction 78.37 %
+  r=10 min -> adjusted ARTP hours 186.33, reduction 62.73 %
+  r=20 min -> adjusted ARTP hours 342.67, reduction 31.47 %
+  r=30 min -> adjusted ARTP hours 499.00, reduction 0.20 %

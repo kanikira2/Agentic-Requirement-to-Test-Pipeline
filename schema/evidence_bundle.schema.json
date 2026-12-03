@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "artp/evidence_bundle.schema.json",
+  "title": "ARTP evidence bundle",
+  "description": "Minimum typed record passed between ARTP agents (paper Section III-A). Field names follow the paper; value types are a suggested encoding for replications.",
+  "type": "object",
+  "required": [
+    "requirement_id", "source_version", "semantic_frame", "ambiguity_flags",
+    "business_rules", "prompt_version", "model_identifier", "candidate_test_ids",
+    "validation_decisions", "coverage_links", "risk_score", "reviewer_action", "timestamp"
+  ],
+  "properties": {
+    "requirement_id": { "type": "string" },
+    "source_version": { "type": "string", "description": "Version or hash of the requirement artifact" },
+    "semantic_frame": {
+      "type": "object",
+      "description": "Output of Agent 1 (Understanding)",
+      "properties": {
+        "actors": { "type": "array", "items": { "type": "string" } },
+        "actions": { "type": "array", "items": { "type": "string" } },
+        "states": { "type": "array", "items": { "type": "string" } },
+        "constraints": { "type": "array", "items": { "type": "string" } },
+        "dependencies": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "ambiguity_flags": {
+      "type": "array",
+      "description": "Output of Agent 2 (Ambiguity)",
+      "items": {
+        "type": "object",
+        "required": ["flag", "severity", "clarification_decision"],
+        "properties": {
+          "flag": { "type": "string" },
+          "severity": { "enum": ["low", "medium", "high"] },
+          "clarification_decision": { "enum": ["resolved", "pending", "escalated"] },
+          "resolved_by": { "type": "string" }
+        }
+      }
+    },
+    "business_rules": { "type": "array", "items": { "type": "string" }, "description": "Only human-approved rules" },
+    "prompt_version": { "type": "string" },
+    "model_identifier": { "type": "string", "description": "Model name, version and inference parameters" },
+    "candidate_test_ids": { "type": "array", "items": { "type": "string" } },
+    "validation_decisions": {
+      "type": "array",
+      "description": "Output of Agent 5 (Quality)",
+      "items": {
+        "type": "object",
+        "required": ["test_id", "decision", "reason"],
+        "properties": {
+          "test_id": { "type": "string" },
+          "decision": { "enum": ["accept", "edit", "reject"] },
+          "reason": { "type": "string" }
+        }
+      }
+    },
+    "coverage_links": {
+      "type": "array",
+      "description": "Output of Agent 6 (Coverage): requirement obligation to test links",
+      "items": {
+        "type": "object",
+        "required": ["obligation", "test_id"],
+        "properties": { "obligation": { "type": "string" }, "test_id": { "type": "string" } }
+      }
+    },
+    "risk_score": {
+      "type": "object",
+      "description": "Output of Agent 7 (Risk)",
+      "properties": {
+        "business_impact": { "type": "number" },
+        "change_exposure": { "type": "number" },
+        "failure_consequence": { "type": "number" },
+        "total": { "type": "number" }
+      }
+    },
+    "regeneration_cycle": { "type": "integer", "minimum": 0, "description": "Bounded by k (Section III-B)" },
+    "reviewer_action": { "enum": ["accept", "edit", "reject", "clarify"] },
+    "reviewer_rationale": { "type": "string" },
+    "timestamp": { "type": "string", "format": "date-time" }
+  }
+}
