@@ -1,0 +1,45 @@
+{
+ "r_break_even_min_per_case": 30.06,
+ "minutes_per_hour": 60,
+ "sensitivity": [
+  {
+   "r_min_per_case": 5,
+   "adjusted_artp_hours": 108.17,
+   "adjusted_reduction_percent": 78.37
+  },
+  {
+   "r_min_per_case": 10,
+   "adjusted_artp_hours": 186.33,
+   "adjusted_reduction_percent": 62.73
+  },
+  {
+   "r_min_per_case": 20,
+   "adjusted_artp_hours": 342.67,
+   "adjusted_reduction_percent": 31.47
+  },
+  {
+   "r_min_per_case": 30,
+   "adjusted_artp_hours": 499.0,
+   "adjusted_reduction_percent": 0.2
+  }
+ ],
+ "provenance": {
+  "schema": "https://github.com/ASSERT-KTH/assert-research-agent/blob/main/schemas/provenance-v1.json",
+  "command": [
+   "python3",
+   "scripts/compute_metrics.py",
+   "--json",
+   "fig3"
+  ],
+  "cwd": ".",
+  "inputs": [
+   {
+    "path": "data/industrial_aggregates.csv",
+    "sha256": "51bab392a0ce355bb7ecdd4bba4051f6ab13245944a9099907bef10c5607b991"
+   }
+  ],
+  "commit": "d737e6c3e1dbfd4494202cc4addb75d82f7aab91",
+  "now": "2026-12-03T23:00:07+00:00",
+  "osaudit": "0.7.0"
+ }
+}

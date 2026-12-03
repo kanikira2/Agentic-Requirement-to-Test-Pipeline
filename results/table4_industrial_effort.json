@@ -1,0 +1,36 @@
+{
+ "inputs": {
+  "N_test_cases": 938,
+  "H_manual_hours": 500.0,
+  "H_artp_hours": 30.0
+ },
+ "derived": {
+  "hours_saved": 470.0,
+  "E_R_percent": 94.0,
+  "S_throughput_ratio": 16.67,
+  "P_M_cases_per_hour": 1.88,
+  "P_A_cases_per_hour": 31.27,
+  "t_M_min_per_case": 31.98,
+  "t_A_min_per_case": 1.92,
+  "r_break_even_min_per_case": 30.06
+ },
+ "provenance": {
+  "schema": "https://github.com/ASSERT-KTH/assert-research-agent/blob/main/schemas/provenance-v1.json",
+  "command": [
+   "python3",
+   "scripts/compute_metrics.py",
+   "--json",
+   "table4"
+  ],
+  "cwd": ".",
+  "inputs": [
+   {
+    "path": "data/industrial_aggregates.csv",
+    "sha256": "51bab392a0ce355bb7ecdd4bba4051f6ab13245944a9099907bef10c5607b991"
+   }
+  ],
+  "commit": "d737e6c3e1dbfd4494202cc4addb75d82f7aab91",
+  "now": "2026-12-03T23:00:07+00:00",
+  "osaudit": "0.7.0"
+ }
+}
